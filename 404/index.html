@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Not Found - Jo3 FileHost</title>
+    <style>
+        :root {
+            --brand-primary: #337ab7;
+            --brand-danger: #d9534f;
+            --text-color: #333333;
+            --text-muted: #777777;
+            --bg-body: #f1f2f7;
+            --panel-border: #dddddd;
+            --panel-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Top Navigation Bar */
+        nav {
+            width: 100%;
+            background-color: #222222;
+            padding: 0 20px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .navbar-brand {
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-links a {
+            color: #9d9d9d;
+            text-decoration: none;
+            font-size: 14px;
+            margin-left: 20px;
+        }
+
+        .nav-links a:hover {
+            color: #ffffff;
+        }
+
+        /* Main Container */
+        .container {
+            width: 100%;
+            max-width: 600px;
+            margin: 80px auto;
+            padding: 0 15px;
+            text-align: center;
+        }
+
+        /* Error Styling */
+        .error-code {
+            font-size: 120px;
+            font-weight: 700;
+            color: var(--text-color);
+            line-height: 1;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.05);
+            letter-spacing: -5px;
+        }
+
+        .error-title {
+            font-size: 24px;
+            font-weight: 500;
+            margin-bottom: 20px;
+            color: var(--brand-danger);
+        }
+
+        .error-message {
+            font-size: 16px;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            line-height: 1.5;
+        }
+
+        /* Buttons */
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 24px;
+            font-size: 14px;
+            font-weight: 500;
+            text-align: center;
+            vertical-align: middle;
+            cursor: pointer;
+            border: 1px solid transparent;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        .btn-primary {
+            background-color: var(--brand-primary);
+            color: white;
+            border-color: #2e6da4;
+        }
+
+        .btn-primary:hover {
+            background-color: #286090;
+            border-color: #204d74;
+        }
+
+        .btn-default {
+            background-color: #ffffff;
+            color: #333333;
+            border-color: #cccccc;
+        }
+
+        .btn-default:hover {
+            background-color: #e6e6e6;
+            border-color: #adadad;
+        }
+
+        /* Footer Note */
+        .footer-note {
+            text-align: center;
+            font-size: 12px;
+            color: #777777;
+            margin-top: 60px;
+        }
+        
+        .footer-note a {
+            color: var(--brand-primary);
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="/" class="navbar-brand">
+            ☁️ Jo3 FileHost
+        </a>
+        <div class="nav-links">
+            <a href="/login">Sign In</a>
+            <a href="/register">Sign Up</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="error-code">404</div>
+        <div class="error-title">Page or File Not Found</div>
+        
+        <div class="error-message">
+            The resource you are looking for might have been removed, had its name changed, expired, or is temporarily unavailable. 
+            If you followed a shared link, please verify it with the sender.
+        </div>
+
+        <div class="btn-group">
+            <a href="/" class="btn btn-primary">Return to Homepage</a>
+            <a href="#" class="btn btn-default">Contact Support</a>
+        </div>
+        
+        <div class="footer-note">
+            Powered by <a href="/">Jo3 FileHost</a>
+        </div>
+    </div>
+
+</body>
+</html>
